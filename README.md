@@ -31,6 +31,14 @@
 
 详细限制和实现边界见 [FEATURES.md](docs/FEATURES.md)。
 
+## 准备一台服务器
+
+**如果还没买服务器，我们极力推荐[雨云](https://www.rainyun.com/awa_?s=ruoyirustby)。**
+
+[![雨云新人优惠，邀请码 awa](docs/images/rainyun-offer.png)](https://www.rainyun.com/awa_?s=ruoyirustby)
+
+[前往雨云注册](https://www.rainyun.com/awa_?s=ruoyirustby)（推广链接），邀请码 **`awa`**。注册未满 3 个月并绑定微信的用户可按[活动规则](https://www.rainyun.com/docs/platform/reward/agent)领取首月五折券，适用产品和实际折扣以结算页为准。
+
 ## 下载运行包
 
 v0.2.1 已包含[单机平滑更新流程](docs/SMOOTH_RELEASE.md)；Rust 验证码仍是单实例内存状态，切流期间已有验证码可能失效。
