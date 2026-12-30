@@ -1,7 +1,5 @@
 # RuoYi-Rust BY
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/08c819ec068d)**　将运行包下载到电脑，再上传到目标服务器，按下方部署说明操作。 文件夹内附版本和 SHA-256 校验值。
-
 保留 **RuoYi-Go BY 的 Vue 3 / TypeScript 管理界面**，后端改用 **Rust + Axum + MySQL** 的开源后台管理框架。
 
 [源码](https://github.com/touensan/ruoyi-rust-by) · [v0.2.1 下载包](https://github.com/touensan/ruoyi-rust-by/releases/tag/v0.2.1) · [功能范围](docs/FEATURES.md) · [部署](docs/DEPLOYMENT.md) · [开发与验证](docs/DEVELOPMENT.md)
@@ -46,6 +44,8 @@
 v0.2.1 已包含[单机平滑更新流程](docs/SMOOTH_RELEASE.md)；Rust 验证码仍是单实例内存状态，切流期间已有验证码可能失效。
 
 在 [v0.2.1 发布页](https://github.com/touensan/ruoyi-rust-by/releases/tag/v0.2.1) 下载 `ruoyi-rust-by-v0.2.1-linux-x86_64.tar.gz` 和 `SHA256SUMS`，放在同一目录后执行 `sha256sum -c SHA256SUMS`。解压到独立目录，按 [部署说明](docs/DEPLOYMENT.md) 配置数据库和密钥；已有部署先备份，再执行 `./ruoyi-rust-by migrate`。包内 `BUILD_INFO.json` 记录源码提交、工具链和后端摘要。
+
+如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/08c819ec068d)。请核对文件名和版本。
 
 ## 从源码开始
 
