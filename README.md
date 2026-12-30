@@ -88,3 +88,12 @@ ai_codex.md          中文项目记忆与交接记录
 - 复用同系列 [ruoyi-php-by](https://github.com/touensan/ruoyi-php-by) 已整理的前端适配和净化数据库定义；服务端代码重新以 Rust 实现。
 
 MIT 开源；原作者版权及依赖许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。欢迎通过 Issues 和 Pull Requests 反馈与贡献。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
