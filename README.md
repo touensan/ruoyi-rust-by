@@ -1,5 +1,7 @@
 # RuoYi-Rust BY
 
+**[夸克网盘离线下载](https://pan.quark.cn/s/08c819ec068d)**　将运行包下载到电脑，再上传到目标服务器，按下方部署说明操作。 文件夹内附版本和 SHA-256 校验值。
+
 保留 **RuoYi-Go BY 的 Vue 3 / TypeScript 管理界面**，后端改用 **Rust + Axum + MySQL** 的开源后台管理框架。
 
 [源码](https://github.com/touensan/ruoyi-rust-by) · [v0.2.1 下载包](https://github.com/touensan/ruoyi-rust-by/releases/tag/v0.2.1) · [功能范围](docs/FEATURES.md) · [部署](docs/DEPLOYMENT.md) · [开发与验证](docs/DEVELOPMENT.md)
